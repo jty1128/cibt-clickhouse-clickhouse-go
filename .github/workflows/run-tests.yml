@@ -3,12 +3,8 @@ name: Tests matrix
 permissions: write-all
 
 on:
-  push:
-    branches:
-      - main
   pull_request:
-    branches:
-      - main
+    branches: ["cibt-base-c16c412c87b9"]
 
 jobs:
   test:
